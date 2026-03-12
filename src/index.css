@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-floor: #1a1a2e;
+  --color-wall: #4a4e69;
+}
